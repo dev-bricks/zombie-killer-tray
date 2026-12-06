@@ -164,13 +164,13 @@ sequenceDiagram
 
 [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) は、固定バージョンの Zombie Killer Tray を Watch モードで別プロセスとして任意に起動できます。以下の MCP サーバーは任意のプロセス管理候補です。実行コマンドが対応する `node_modules`／パッケージのエントリポイントに一致し、既存のすべてのプロセス確認と適用時の保護策を満たす場合に限り、候補になります。リンクの掲載は本プロジェクトの依存関係やインポート済みモジュールを意味しません。
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — 任意の MCP サーバー候補
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — 任意の MCP サーバー候補
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — 任意の MCP サーバー候補
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) — 任意の MCP サーバー候補
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp) — 任意の MCP サーバー候補
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) — 任意の MCP サーバー候補
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) — 任意の MCP サーバー候補
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — 任意の MCP サーバー候補
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — 任意の MCP サーバー候補
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — 任意の MCP サーバー候補
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp) — 任意の MCP サーバー候補
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp) — 任意の MCP サーバー候補
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) — 任意の MCP サーバー候補
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) — 任意の MCP サーバー候補
 
 <a id="sec-08"></a><a id="features--capabilities"></a><a id="kernfunktionen--faehigkeiten"></a><a id="kernfunktionen--fähigkeiten"></a>
 ## 8. 機能

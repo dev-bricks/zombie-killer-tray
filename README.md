@@ -165,13 +165,13 @@ This project covers one narrow workflow: checking a configured set of Windows MC
 
 [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) can optionally start a pinned version of Zombie Killer Tray in watch mode as a separate process. The linked MCP servers are optional process-maintenance candidates. A running process is eligible only when its command matches the supported `node_modules` package entrypoint and it passes every existing process and apply guard. Listing a server does not make it a project dependency or imported module.
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — optional MCP server candidate
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — optional MCP server candidate
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — optional MCP server candidate
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) — optional MCP server candidate
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp) — optional MCP server candidate
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) — optional MCP server candidate
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) — optional MCP server candidate
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — optional MCP server candidate
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — optional MCP server candidate
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — optional MCP server candidate
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp) — optional MCP server candidate
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp) — optional MCP server candidate
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) — optional MCP server candidate
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) — optional MCP server candidate
 
 <a id="sec-08"></a><a id="features--capabilities"></a><a id="kernfunktionen--faehigkeiten"></a><a id="kernfunktionen--fähigkeiten"></a>
 ## 8. Features & Capabilities

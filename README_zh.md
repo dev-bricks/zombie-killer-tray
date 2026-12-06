@@ -164,13 +164,13 @@ sequenceDiagram
 
 [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) 可选择以监视模式作为独立进程启动固定版本的 Zombie Killer Tray。下面链接的 MCP 服务器是可选的进程维护候选项。只有当运行命令符合受支持的 `node_modules` 包入口并通过所有现有进程检查与执行操作保护条件时，进程才可能符合条件。列出链接并不表示这些服务器是本项目的依赖或导入模块。
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — 可选的 MCP 服务器候选项
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — 可选的 MCP 服务器候选项
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — 可选的 MCP 服务器候选项
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) — 可选的 MCP 服务器候选项
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp) — 可选的 MCP 服务器候选项
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) — 可选的 MCP 服务器候选项
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp) — 可选的 MCP 服务器候选项
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) — 可选的 MCP 服务器候选项
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) — 可选的 MCP 服务器候选项
 
 <a id="sec-08"></a><a id="features--capabilities"></a><a id="kernfunktionen--faehigkeiten"></a><a id="kernfunktionen--fähigkeiten"></a>
 ## 8. 功能与能力
