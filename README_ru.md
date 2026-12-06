@@ -164,13 +164,13 @@ sequenceDiagram
 
 [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) может по выбору запускать закреплённую версию Zombie Killer Tray в режиме наблюдения как отдельный процесс. Ссылки ниже ведут на необязательные кандидаты для обслуживания процессов MCP. Команда процесса-кандидата должна соответствовать поддерживаемой точке входа пакета в `node_modules` и проходить все действующие проверки процесса и применения. Наличие ссылки не делает сервер зависимостью проекта или импортируемым модулем.
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — необязательный кандидат MCP-сервера
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — необязательный кандидат MCP-сервера
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — необязательный кандидат MCP-сервера
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) — необязательный кандидат MCP-сервера
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp) — необязательный кандидат MCP-сервера
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) — необязательный кандидат MCP-сервера
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp) — необязательный кандидат MCP-сервера
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) — необязательный кандидат MCP-сервера
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) — необязательный кандидат MCP-сервера
 
 <a id="sec-08"></a><a id="features--capabilities"></a><a id="kernfunktionen--faehigkeiten"></a><a id="kernfunktionen--fähigkeiten"></a>
 ## 8. Возможности

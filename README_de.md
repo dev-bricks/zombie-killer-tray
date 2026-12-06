@@ -165,13 +165,13 @@ Das Projekt deckt einen eng umrissenen Ablauf ab: Es prüft eine konfigurierte A
 
 [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) kann optional eine festgelegte Version von Zombie Killer Tray im Watch-Modus als separaten Prozess starten. Die verlinkten MCP-Server sind optionale Kandidaten für die Prozesspflege. Ein laufender Prozess kommt nur infrage, wenn sein Aufruf dem unterstützten `node_modules`-Paketeinstiegspunkt entspricht und alle bestehenden Prozess- und Apply-Prüfungen erfüllt. Die Links machen die Server weder zu Projektabhängigkeiten noch zu importierten Modulen.
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — optionaler MCP-Serverkandidat
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — optionaler MCP-Serverkandidat
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — optionaler MCP-Serverkandidat
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) — optionaler MCP-Serverkandidat
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp) — optionaler MCP-Serverkandidat
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) — optionaler MCP-Serverkandidat
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp) — optionaler MCP-Serverkandidat
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) — optionaler MCP-Serverkandidat
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) — optionaler MCP-Serverkandidat
 
 <a id="sec-08"></a><a id="features--capabilities"></a><a id="kernfunktionen--faehigkeiten"></a><a id="kernfunktionen--fähigkeiten"></a>
 ## 8. Funktionen und Fähigkeiten
